@@ -21,9 +21,9 @@
 **MFC Ver1.0へのマージ方法<br/>**
 <br/>
 1. mfc.beans　パッケージに以下のファイルをコピー<br/>
-   GoogleSearchResult.java<br/>
+&nbsp; &nbsp;    GoogleSearchResult.java<br/>
 2. mfc.service　パッケージに以下のファイルをコピー<br/>
-   ArtistVideoLinkService.java<br/>
+&nbsp; &nbsp;    ArtistVideoLinkService.java<br/>
 3. mfc.enums パッケージをすべてコピー<br/>
 4. mfc.utilities パッケージをすべてコピー<br/>
 5. mfc.webtools　パッケージをすべてコピー<br/>
