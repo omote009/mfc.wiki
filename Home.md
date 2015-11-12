@@ -3,24 +3,27 @@
 
 ### 開発機能０１：Youtube動画リンク自動取得機能
 **コード例  0OKeOmBsMw はアーティストコード**<br/>
+<br/>
  @Resource<br/>
  private ArtistVideoLinkService artistVideoLinkService;<br/>
 
  int status = artistVideoLinkService.automaticAddVideoLinkFromYoutube("0OKeOmBsMw");<br/>
 
- **機能<br/>**  
+ **機能<br/>** 
+<br/> 
 1. 指定したアーティストコードでアーティストマスタテーブルから「アーティスト名」を取得する。<br/>
 2. "アーティスト名"で、Google検索を行い、youtube動画のみを100件取り出す。<br/>
 3. タイトルに「MV」「PV」「Musicvideo」「ミュージックビデオ」が含まれる結果のみ抽出する。<br/>
 4. URLから動画キーのみ取り出し、すでにDBに登録済かを検査し、登録済ならスキップする。<br/>
 5. 登録済でなければ、URLを再構築して「アーティストリンク」テーブルにinsertする。<br/>
-6. 取得した100件すべてに対して繰り返す。<br/>
+6. 取得した100件すべてに対して繰り返す。statusに更新したレコード数を返す。<br/>
 
 **MFC Ver1.0へのマージ方法<br/>**
+<br/>
 1. mfc.beans　パッケージに以下のファイルをコピー<br/>
-GoogleSearchResult.java<br/>
+   GoogleSearchResult.java<br/>
 2. mfc.service　パッケージに以下のファイルをコピー<br/>
-ArtistVideoLinkService.java<br/>
+   ArtistVideoLinkService.java<br/>
 3. mfc.enums パッケージをすべてコピー<br/>
 4. mfc.utilities パッケージをすべてコピー<br/>
 5. mfc.webtools　パッケージをすべてコピー<br/>
