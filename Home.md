@@ -3,13 +3,12 @@
 
 ### 開発機能０１：Youtube動画リンク自動取得機能
 `
- // DI
+ **** コード例  0OKeOmBsMw はアーティストコード
  @Resource<br/>
- private ArtistVideoLinkService artistVideoLinkService;
+ private ArtistVideoLinkService artistVideoLinkService;<br/>
 
- // 使い方<br/>
- {アーティストコード}の部分を0OKeOmBsMw　等のアーティストコードに置き換える。<br/>
- int status = artistVideoLinkService.automaticAddVideoLinkFromYoutube("{アーティストコード}");
+ int status = artistVideoLinkService.automaticAddVideoLinkFromYoutube("0OKeOmBsMw");
+
+ **** 機能 
 `
-
 
