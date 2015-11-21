@@ -28,7 +28,7 @@
 4. mfc.utilities パッケージをすべてコピー<br/>
 5. mfc.webtools　パッケージをすべてコピー<br/>
 
-** 追加必要ライブラリ
+** 追加必要ライブラリ<br/>
  ・htmlcleaner-2.15.jar<br/>
  ・org.apache.httpcomponents.httpclient_4.5.1.jar<br/>
  ・org.apache.httpcomponents.httpcore_4.4.3.jar<br/>
