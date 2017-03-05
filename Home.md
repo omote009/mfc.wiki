@@ -1,1 +1,1 @@
-Welcome to the mfc wiki!
+naoki　に頼まれて対応した検索機能
